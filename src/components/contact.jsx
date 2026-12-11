@@ -1,14 +1,17 @@
 import { useState } from "react";
 import emailjs from "emailjs-com";
-import React from "react";
+import { Brand } from "./navigation";
 
 const initialState = {
   name: "",
   email: "",
   message: "",
 };
+
 export const Contact = (props) => {
   const [{ name, email, message }, setState] = useState(initialState);
+  const [status, setStatus] = useState("idle");
+  const data = props.data;
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -18,7 +21,7 @@ export const Contact = (props) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log(name, email, message);
+    setStatus("sending");
 
     emailjs
       .sendForm(
@@ -28,132 +31,148 @@ export const Contact = (props) => {
         "e_iO79QUz17hIW7gw"
       )
       .then(
-        (result) => {
-          console.log(result.text);
+        () => {
           clearState();
+          setStatus("sent");
         },
         (error) => {
           console.log(error.text);
+          setStatus("error");
         }
       );
   };
+
   return (
     <div>
-      <div id="contact">
-        <div className="container">
-          <div className="col-md-8">
-            <div className="row">
-              <div className="section-title">
-                <h2>Entre em contato</h2>
-                <p>
-                  Por favor, preencha o formulário abaixo para nos enviar um
-                  e-mail e entraremos em contato com você o mais breve possível.
-                </p>
-              </div>
-              <form name="sentMessage" validate onSubmit={handleSubmit}>
-                <div className="row">
-                  <div className="col-md-6">
-                    <div className="form-group">
-                      <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        className="form-control"
-                        placeholder="Nome"
-                        required
-                        onChange={handleChange}
-                      />
-                      <p className="help-block text-danger"></p>
-                    </div>
-                  </div>
-                  <div className="col-md-6">
-                    <div className="form-group">
-                      <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        className="form-control"
-                        placeholder="Email"
-                        required
-                        onChange={handleChange}
-                      />
-                      <p className="help-block text-danger"></p>
-                    </div>
-                  </div>
-                </div>
-                <div className="form-group">
-                  <textarea
-                    name="message"
-                    id="message"
-                    className="form-control"
-                    rows="4"
-                    placeholder="Mensagem"
-                    required
-                    onChange={handleChange}
-                  ></textarea>
-                  <p className="help-block text-danger"></p>
-                </div>
-                <div id="success"></div>
-                <button type="submit" className="btn btn-custom btn-lg">
-                  Enviar mensagem
-                </button>
-              </form>
-            </div>
-          </div>
-          <div className="col-md-3 col-md-offset-1 contact-info">
-            <div className="contact-item">
-              <h3>Contato</h3>
-              <p>
-                <span>
-                  <i className="fa fa-map-marker"></i> Endereço
+      <section id="contact">
+        <div className="hero-glow hero-glow-1"></div>
+        <div className="container contact-grid">
+          <div className="contact-intro">
+            <span className="section-eyebrow">Contato</span>
+            <h2>Vamos tirar sua ideia do papel?</h2>
+            <p>
+              Preencha o formulário ou fale direto com a gente. Respondemos o
+              mais breve possível.
+            </p>
+            <ul className="contact-list">
+              <li>
+                <span className="contact-icon">
+                  <i className="fa fa-map-marker"></i>
                 </span>
-                {props.data ? props.data.address : "loading"}
-              </p>
-            </div>
-            <div className="contact-item">
-              <p>
-                <span>
-                  <i className="fa fa-phone"></i> Telefone
-                </span>{" "}
-                {props.data ? props.data.phone : "loading"}
-              </p>
-            </div>
-            <div className="contact-item">
-              <p>
-                <span>
-                  <i className="fa fa-envelope-o"></i> Email
-                </span>{" "}
-                {props.data ? props.data.email : "loading"}
-              </p>
+                <div>
+                  <small>Endereço</small>
+                  {data ? data.address : ""}
+                </div>
+              </li>
+              <li>
+                <span className="contact-icon">
+                  <i className="fa fa-phone"></i>
+                </span>
+                <div>
+                  <small>Telefone</small>
+                  {data ? data.phone : ""}
+                </div>
+              </li>
+              <li>
+                <span className="contact-icon">
+                  <i className="fa fa-envelope-o"></i>
+                </span>
+                <div>
+                  <small>Email</small>
+                  {data ? data.email : ""}
+                </div>
+              </li>
+            </ul>
+            <div className="contact-social">
+              <a
+                href={data ? data.whatsapp : "/"}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <i className="fa fa-whatsapp"></i>
+              </a>
+              <a
+                href={data ? data.instagram : "/"}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i className="fa fa-instagram"></i>
+              </a>
             </div>
           </div>
-          <div className="col-md-12">
-            <div className="row">
-              <div className="social">
-                <ul>
-                  <li>
-                    <a href={props.data ? props.data.instagram : "/"}>
-                      <i className="fa fa-instagram"></i>
-                    </a>
-                  </li>
-                  <li>
-                    <a href={props.data ? props.data.whatsapp : "/"}>
-                      <i className="fa fa-whatsapp"></i>
-                    </a>
-                  </li>
-                </ul>
+
+          <form className="contact-form" name="sentMessage" onSubmit={handleSubmit}>
+            <div className="contact-form-row">
+              <div className="form-group">
+                <label htmlFor="name">Nome</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  className="form-control"
+                  placeholder="Seu nome"
+                  required
+                  value={name}
+                  onChange={handleChange}
+                />
+              </div>
+              <div className="form-group">
+                <label htmlFor="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  className="form-control"
+                  placeholder="voce@empresa.com"
+                  required
+                  value={email}
+                  onChange={handleChange}
+                />
               </div>
             </div>
-          </div>
+            <div className="form-group">
+              <label htmlFor="message">Mensagem</label>
+              <textarea
+                name="message"
+                id="message"
+                className="form-control"
+                rows="5"
+                placeholder="Conte um pouco sobre o seu projeto"
+                required
+                value={message}
+                onChange={handleChange}
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              className="btn btn-custom btn-lg"
+              disabled={status === "sending"}
+            >
+              {status === "sending" ? "Enviando..." : "Enviar mensagem"}
+            </button>
+            {status === "sent" && (
+              <p className="form-status form-status-ok">
+                <i className="fa fa-check-circle"></i> Mensagem enviada! Em
+                breve entraremos em contato.
+              </p>
+            )}
+            {status === "error" && (
+              <p className="form-status form-status-error">
+                <i className="fa fa-exclamation-circle"></i> Não foi possível
+                enviar. Tente novamente ou chame no WhatsApp.
+              </p>
+            )}
+          </form>
         </div>
-      </div>
-      <div id="footer">
-        <div className="container text-center">
-          <p>
-            &copy; 2026 Vertex Sistemas, Todos os direitos reservados.
-          </p>
+      </section>
+      <footer id="footer">
+        <div className="container footer-inner">
+          <Brand light />
+          <p>&copy; 2026 Vertex Sistemas. Todos os direitos reservados.</p>
         </div>
-      </div>
+      </footer>
     </div>
   );
 };

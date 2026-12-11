@@ -1,17 +1,26 @@
-import React from "react";
-
-export const Image = ({ title, largeImage, smallImage }) => {
+export const Image = ({ title, largeImage, smallImage, url }) => {
   return (
-    <div className="portfolio-item">
-      <div className="hover-bg">
-        {" "}
-        <a href={largeImage} title={title} data-lightbox-gallery="gallery1">
-          <div className="hover-text">
-            <h4>{title}</h4>
-          </div>
-          <img src={smallImage} className="img-responsive" alt={title} />{" "}
-        </a>{" "}
+    <a
+      className="portfolio-card"
+      href={url || largeImage}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={title}
+    >
+      <div className="portfolio-thumb">
+        <div className="window-bar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <img src={smallImage} alt={title} />
       </div>
-    </div>
+      <div className="portfolio-info">
+        <h4>{title}</h4>
+        <span className="portfolio-link">
+          Ver site <i className="fa fa-external-link"></i>
+        </span>
+      </div>
+    </a>
   );
 };

@@ -1,43 +1,32 @@
-import React from "react";
-
 export const About = (props) => {
+  const data = props.data;
+  const reasons = data ? [...data.Why, ...data.Why2] : [];
+
   return (
-    <div id="about">
+    <section id="about">
       <div className="container">
-        <div className="row">
-          <div className="col-xs-12 col-md-6">
-            {" "}
-            <img src="img/about.png" className="img-responsive" alt="" />{" "}
+        <div className="about-grid">
+          <div className="about-text">
+            <span className="section-eyebrow">Sobre nós</span>
+            <h2>Tecnologia que resolve o problema do seu negócio</h2>
+            <p>{data ? data.paragraph : "Carregando..."}</p>
+            <a href="#portfolio" className="btn btn-custom page-scroll">
+              Ver projetos
+            </a>
           </div>
-          <div className="col-xs-12 col-md-6">
-            <div className="about-text">
-              <h2>Sobre nós</h2>
-              <p>{props.data ? props.data.paragraph : "loading..."}</p>
-              <h3>Por que nos escolher?</h3>
-              <div className="list-style">
-                <div className="col-lg-6 col-sm-6 col-xs-12">
-                  <ul>
-                    {props.data
-                      ? props.data.Why.map((d, i) => (
-                          <li key={`${d}-${i}`}>{d}</li>
-                        ))
-                      : "loading"}
-                  </ul>
-                </div>
-                <div className="col-lg-6 col-sm-6 col-xs-12">
-                  <ul>
-                    {props.data
-                      ? props.data.Why2.map((d, i) => (
-                          <li key={`${d}-${i}`}> {d}</li>
-                        ))
-                      : "Carregando"}
-                  </ul>
-                </div>
-              </div>
-            </div>
+          <div className="about-card">
+            <h3>Por que nos escolher?</h3>
+            <ul className="about-reasons">
+              {reasons.map((reason, i) => (
+                <li key={`${reason}-${i}`}>
+                  <i className="fa fa-check"></i>
+                  {reason}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };

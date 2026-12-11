@@ -1,7 +1,13 @@
 {
   "Header": {
-  "title": "Soluções Digitais Sob Medida",
-  "paragraph": "Desenvolvemos software, sites responsivos e automações inteligentes para otimizar processos e impulsionar negócios com inovação e tecnologia."
+    "title": "Soluções digitais",
+    "highlight": "sob medida para o seu negócio",
+    "paragraph": "Desenvolvemos software, sites responsivos e automações inteligentes para otimizar processos e impulsionar negócios com inovação e tecnologia.",
+    "stats": [
+      { "value": "4+", "label": "anos de experiência" },
+      { "value": "4", "label": "sistemas prontos" },
+      { "value": "100+", "label": "projetos desenvolvidos" }
+    ]
   },
   "About": {
     "paragraph": "Somos especialistas em criar soluções digitais eficientes, alinhadas às necessidades do seu negócio. Com mais de 4 anos de experiência no desenvolvimento de sistemas, automação de processos e criação de sites responsivos, estamos sempre focados em performance, inovação e experiência do usuário.",
@@ -76,23 +82,50 @@
         "Gestão da equipe, dos serviços e dos clientes",
         "Painel financeiro com comissões e lucro da casa"
       ]
+    },
+    {
+      "title": "Conta Certa",
+      "image": "img/portfolio/contacerta.png",
+      "summary": "Controle financeiro simples e direto: registre receitas e despesas, importe o extrato do banco e veja para onde vai o seu dinheiro.",
+      "highlights": [
+        "Importação de extrato OFX",
+        "Dashboard mensal",
+        "Categorias e regras automáticas"
+      ],
+      "description": "Solução pronta para controle financeiro, com lançamentos de receitas e despesas, importação do extrato bancário e um dashboard mensal que mostra saldo, gastos por categoria e gastos por dia.",
+      "features": [
+        "Lançamentos manuais de receitas e despesas",
+        "Importação de extrato OFX com detecção de duplicadas",
+        "Categorias personalizadas e regras automáticas de categorização",
+        "Dashboard com saldo, gráficos e comparação com o mês anterior",
+        "Controle de acesso com aprovação pelo administrador e modo escuro"
+      ]
     }
   ],
   "Gallery": [
     {
-      "title": "Sistema de Gerenciamento",
-      "largeImage": "img/portfolio/matoscontrol.png",
-      "smallImage": "img/portfolio/matoscontrol.png"
-    },
-    {
       "title": "Site Pousada",
       "largeImage": "img/portfolio/pousada.png",
-      "smallImage": "img/portfolio/pousada.png"
+      "smallImage": "img/portfolio/pousada.png",
+      "url": "https://www.pousadalr.com/"
     },
     {
       "title": "Loja de Bicicleta",
       "largeImage": "img/portfolio/bike.png",
-      "smallImage": "img/portfolio/bike.png"
+      "smallImage": "img/portfolio/bike.png",
+      "url": "https://loja-bike-five.vercel.app/"
+    },
+    {
+      "title": "Site Energia Solar",
+      "largeImage": "img/portfolio/solar.png",
+      "smallImage": "img/portfolio/solar.png",
+      "url": "https://techmaster-solar.vercel.app/"
+    },
+    {
+      "title": "Sistema de Gerenciamento",
+      "largeImage": "img/portfolio/matoscontrol.png",
+      "smallImage": "img/portfolio/matoscontrol.png",
+      "url": "https://matoscontrol.netlify.app/"
     }
   ],
  "Services": [

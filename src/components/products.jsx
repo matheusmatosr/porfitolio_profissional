@@ -4,7 +4,7 @@ const ProductCard = ({ product }) => {
   const [flipped, setFlipped] = useState(false);
 
   return (
-    <div className="col-sm-6 col-md-4">
+    <div className="col-sm-6">
       <div className={`product-card${flipped ? " is-flipped" : ""}`}>
         <div className="product-card-inner">
           <div className="product-card-front">
@@ -69,10 +69,11 @@ const ProductCard = ({ product }) => {
 
 export const Products = (props) => {
   return (
-    <div id="products" className="text-center">
+    <div id="products">
       <div className="container">
         <div className="section-title">
-          <h2>Produtos</h2>
+          <span className="section-eyebrow">Produtos</span>
+          <h2>Sistemas prontos para usar</h2>
           <p>
             Além de projetos sob medida, temos sistemas 100% prontos para uso,
             desenvolvidos com base em anos de experiência no setor e
