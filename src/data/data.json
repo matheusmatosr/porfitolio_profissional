@@ -60,6 +60,7 @@
     {
       "title": "Barbearia",
       "image": "img/portfolio/barbearia.png",
+      "url": "https://sistema-barbearia-vertex.vercel.app/",
       "summary": "Agendamento online com áreas separadas para clientes, barbeiros e administração da barbearia.",
       "highlights": [
         "Agendamento online",
@@ -78,6 +79,7 @@
     {
       "title": "Oficina Mecânica",
       "image": "img/portfolio/autoTech.png",
+      "url": "https://autotech-oficina.vercel.app/",
       "summary": "Organização de ordens de serviço, clientes e veículos para oficinas mecânicas de qualquer porte.",
       "highlights": [
         "Ordens de serviço",
@@ -114,6 +116,7 @@
     {
       "title": "Distribuidoras",
       "image": "img/portfolio/distribuidora.png",
+      "url": "https://stockbebidas.vercel.app/",
       "summary": "Gestão completa de pedidos, estoque e vendedores para distribuidoras que precisam de agilidade no dia a dia.",
       "highlights": [
         "Estoque em tempo real",

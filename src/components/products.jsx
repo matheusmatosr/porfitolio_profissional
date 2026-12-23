@@ -55,11 +55,11 @@ const ProductCard = ({ product }) => {
               {product.url && (
                 <a
                   href={product.url}
-                  className="btn btn-link"
+                  className="btn btn-site"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Ver site
+                  <i className="fa fa-external-link"></i> Ver site
                 </a>
               )}
               <button
