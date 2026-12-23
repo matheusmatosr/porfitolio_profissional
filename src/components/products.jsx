@@ -52,6 +52,16 @@ const ProductCard = ({ product }) => {
               >
                 Assinar
               </a>
+              {product.url && (
+                <a
+                  href={product.url}
+                  className="btn btn-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver site
+                </a>
+              )}
               <button
                 type="button"
                 className="btn btn-link"

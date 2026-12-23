@@ -4,9 +4,18 @@
     "highlight": "sob medida para o seu negócio",
     "paragraph": "Desenvolvemos software, sites responsivos e automações inteligentes para otimizar processos e impulsionar negócios com inovação e tecnologia.",
     "stats": [
-      { "value": "4+", "label": "anos de experiência" },
-      { "value": "4", "label": "sistemas prontos" },
-      { "value": "100+", "label": "projetos desenvolvidos" }
+      {
+        "value": "4+",
+        "label": "anos de experiência"
+      },
+      {
+        "value": "5",
+        "label": "sistemas prontos"
+      },
+      {
+        "value": "100+",
+        "label": "projetos desenvolvidos"
+      }
     ]
   },
   "About": {
@@ -30,39 +39,22 @@
   },
   "Products": [
     {
-      "title": "Distribuidoras",
-      "image": "img/portfolio/distribuidora.png",
-      "summary": "Gestão completa de pedidos, estoque e vendedores para distribuidoras que precisam de agilidade no dia a dia.",
+      "title": "Acha Cliente",
+      "image": "img/portfolio/achacliente.png",
+      "url": "https://achacliente.vercel.app/",
+      "summary": "Prospecção de clientes por raio: marque um ponto no mapa, escolha o nicho e receba as empresas da região com abordagem automática por e-mail.",
       "highlights": [
-        "Estoque em tempo real",
-        "Pedidos e vendedores",
-        "Relatórios de vendas"
+        "Busca por raio de até 50 km",
+        "E-mail automático",
+        "Funil de vendas"
       ],
-      "description": "Solução pronta para distribuidoras controlarem pedidos, estoque, clientes e equipe de vendas em um só lugar, com relatórios que ajudam a tomar decisões mais rápidas.",
+      "description": "Novo produto para encontrar clientes locais. Busca empresas por raio e por nicho, mostra quem mais precisa do que você vende e envia a abordagem por e-mail no piloto automático, com fila de WhatsApp e funil de vendas.",
       "features": [
-        "Cadastro de clientes, produtos e fornecedores",
-        "Controle de estoque em tempo real",
-        "Emissão e acompanhamento de pedidos",
-        "Gestão de vendedores e comissões",
-        "Relatórios financeiros e de vendas"
-      ]
-    },
-    {
-      "title": "Oficina Mecânica",
-      "image": "img/portfolio/autoTech.png",
-      "summary": "Organização de ordens de serviço, clientes e veículos para oficinas mecânicas de qualquer porte.",
-      "highlights": [
-        "Ordens de serviço",
-        "Histórico por veículo",
-        "Orçamentos rápidos"
-      ],
-      "description": "Solução pronta para oficinas mecânicas organizarem ordens de serviço, histórico de veículos e atendimento aos clientes, ganhando tempo e evitando retrabalho.",
-      "features": [
-        "Ordens de serviço com acompanhamento por status",
-        "Histórico completo por veículo e cliente",
-        "Controle de peças e serviços utilizados",
-        "Orçamentos rápidos para aprovação do cliente",
-        "Relatórios de faturamento e produtividade"
+        "Busca por raio de 0,5 a 50 km com mais de 30 nichos prontos",
+        "Prioridade e motivo de abordagem conforme o que você vende",
+        "Busca e verificação de e-mail no site de cada empresa",
+        "Campanhas de e-mail com modelos, limite diário e follow-up automático",
+        "Funil de vendas e fila de WhatsApp com mensagem pronta"
       ]
     },
     {
@@ -84,6 +76,24 @@
       ]
     },
     {
+      "title": "Oficina Mecânica",
+      "image": "img/portfolio/autoTech.png",
+      "summary": "Organização de ordens de serviço, clientes e veículos para oficinas mecânicas de qualquer porte.",
+      "highlights": [
+        "Ordens de serviço",
+        "Histórico por veículo",
+        "Orçamentos rápidos"
+      ],
+      "description": "Solução pronta para oficinas mecânicas organizarem ordens de serviço, histórico de veículos e atendimento aos clientes, ganhando tempo e evitando retrabalho.",
+      "features": [
+        "Ordens de serviço com acompanhamento por status",
+        "Histórico completo por veículo e cliente",
+        "Controle de peças e serviços utilizados",
+        "Orçamentos rápidos para aprovação do cliente",
+        "Relatórios de faturamento e produtividade"
+      ]
+    },
+    {
       "title": "Conta Certa",
       "image": "img/portfolio/contacerta.png",
       "summary": "Controle financeiro simples e direto: registre receitas e despesas, importe o extrato do banco e veja para onde vai o seu dinheiro.",
@@ -99,6 +109,24 @@
         "Categorias personalizadas e regras automáticas de categorização",
         "Dashboard com saldo, gráficos e comparação com o mês anterior",
         "Controle de acesso com aprovação pelo administrador e modo escuro"
+      ]
+    },
+    {
+      "title": "Distribuidoras",
+      "image": "img/portfolio/distribuidora.png",
+      "summary": "Gestão completa de pedidos, estoque e vendedores para distribuidoras que precisam de agilidade no dia a dia.",
+      "highlights": [
+        "Estoque em tempo real",
+        "Pedidos e vendedores",
+        "Relatórios de vendas"
+      ],
+      "description": "Solução pronta para distribuidoras controlarem pedidos, estoque, clientes e equipe de vendas em um só lugar, com relatórios que ajudam a tomar decisões mais rápidas.",
+      "features": [
+        "Cadastro de clientes, produtos e fornecedores",
+        "Controle de estoque em tempo real",
+        "Emissão e acompanhamento de pedidos",
+        "Gestão de vendedores e comissões",
+        "Relatórios financeiros e de vendas"
       ]
     }
   ],
@@ -128,7 +156,7 @@
       "url": "https://matoscontrol.netlify.app/"
     }
   ],
- "Services": [
+  "Services": [
     {
       "icon": "fa fa-laptop",
       "name": "Software",
