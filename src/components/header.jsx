@@ -42,7 +42,7 @@ export const Header = (props) => {
               <span></span>
               <span></span>
             </div>
-            <img src="img/portfolio/barbearia.png" alt="Sistema para barbearia" />
+            <img src="img/portfolio/contacerta.png" alt="Sistema Conta Certa" />
           </div>
           <div className="hero-window hero-window-front">
             <div className="window-bar">
@@ -50,7 +50,7 @@ export const Header = (props) => {
               <span></span>
               <span></span>
             </div>
-            <img src="img/portfolio/contacerta.png" alt="Sistema Conta Certa" />
+            <img src="img/portfolio/achacliente.png" alt="Sistema Acha Cliente" />
           </div>
         </div>
       </div>
