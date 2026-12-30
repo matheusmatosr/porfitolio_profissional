@@ -9,7 +9,7 @@
         "label": "anos de experiência"
       },
       {
-        "value": "5",
+        "value": "6",
         "label": "sistemas prontos"
       },
       {
@@ -77,6 +77,25 @@
       ]
     },
     {
+      "title": "Restaurante",
+      "image": "img/portfolio/restaurante.png",
+      "url": "https://meu-cardapio-inteligente.vercel.app/",
+      "summary": "Cardápio digital com realidade aumentada: o cliente vê o prato em tamanho real na mesa e faz o pedido pelo celular.",
+      "highlights": [
+        "Prato em tamanho real",
+        "Pedido por QR Code",
+        "Garçom e cozinha conectados"
+      ],
+      "description": "Solução pronta para restaurantes, pizzarias e lanchonetes. O cliente lê o QR Code da mesa, vê o prato em tamanho real pelo celular e faz o pedido, que cai direto na cozinha e aparece na tela do garçom.",
+      "features": [
+        "Cardápio com realidade aumentada e fotos dos pratos",
+        "Pedido pelo celular, com QR Code em cada mesa",
+        "Tela da cozinha com fila, preparo e tempo de espera",
+        "Tela do garçom com mesas, chamados e fechamento da conta",
+        "Painel com cardápio, equipe, cores da marca e vendas"
+      ]
+    },
+    {
       "title": "Oficina Mecânica",
       "image": "img/portfolio/autoTech.png",
       "url": "https://autotech-oficina.vercel.app/",
@@ -96,24 +115,6 @@
       ]
     },
     {
-      "title": "Conta Certa",
-      "image": "img/portfolio/contacerta.png",
-      "summary": "Controle financeiro simples e direto: registre receitas e despesas, importe o extrato do banco e veja para onde vai o seu dinheiro.",
-      "highlights": [
-        "Importação de extrato OFX",
-        "Dashboard mensal",
-        "Categorias e regras automáticas"
-      ],
-      "description": "Solução pronta para controle financeiro, com lançamentos de receitas e despesas, importação do extrato bancário e um dashboard mensal que mostra saldo, gastos por categoria e gastos por dia.",
-      "features": [
-        "Lançamentos manuais de receitas e despesas",
-        "Importação de extrato OFX com detecção de duplicadas",
-        "Categorias personalizadas e regras automáticas de categorização",
-        "Dashboard com saldo, gráficos e comparação com o mês anterior",
-        "Controle de acesso com aprovação pelo administrador e modo escuro"
-      ]
-    },
-    {
       "title": "Distribuidoras",
       "image": "img/portfolio/distribuidora.png",
       "url": "https://stockbebidas.vercel.app/",
@@ -130,6 +131,24 @@
         "Emissão e acompanhamento de pedidos",
         "Gestão de vendedores e comissões",
         "Relatórios financeiros e de vendas"
+      ]
+    },
+    {
+      "title": "Conta Certa",
+      "image": "img/portfolio/contacerta.png",
+      "summary": "Controle financeiro simples e direto: registre receitas e despesas, importe o extrato do banco e veja para onde vai o seu dinheiro.",
+      "highlights": [
+        "Importação de extrato OFX",
+        "Dashboard mensal",
+        "Categorias e regras automáticas"
+      ],
+      "description": "Solução pronta para controle financeiro, com lançamentos de receitas e despesas, importação do extrato bancário e um dashboard mensal que mostra saldo, gastos por categoria e gastos por dia.",
+      "features": [
+        "Lançamentos manuais de receitas e despesas",
+        "Importação de extrato OFX com detecção de duplicadas",
+        "Categorias personalizadas e regras automáticas de categorização",
+        "Dashboard com saldo, gráficos e comparação com o mês anterior",
+        "Controle de acesso com aprovação pelo administrador e modo escuro"
       ]
     }
   ],
